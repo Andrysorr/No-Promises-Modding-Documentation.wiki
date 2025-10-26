@@ -22,3 +22,5 @@ For Gamemaker, the versions are the following:
 
 If the runtime doesn't install when first booting this version of Gamemaker, i reccomend downloading it and unzipping it in:
 **C:\ProgramData\GameMakerStudio2\Cache\runtimes**
+
+As for the No Promises decomp, you can find it the [No Promises Discord server](https://discord.gg/EHem9S42Rb) in the #np-decomp channel, to access it, you need to be verified with your original copy of Pizza Tower. 
