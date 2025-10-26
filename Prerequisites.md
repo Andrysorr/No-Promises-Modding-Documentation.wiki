@@ -15,7 +15,7 @@ To start modding No Promises, you will need to have various stuff, the things ne
 
 # Regarding Gamemaker and the No Promises Decomp:
 
-For Gamemaker the versions are the following:
+For Gamemaker, the versions are the following:
 - **I.D.E. [2023.6.0.92](https://gms.yoyogames.com/GameMaker-Installer-2023.6.0.92.exe)**
 - **Runtime [2023.6.0.139](https://cdn.discordapp.com/attachments/1414524358499635262/1415803463656411248/runtime-2023.6.0.139.zip?ex=68ff33fa&is=68fde27a&hm=c0610591554cdaaef2235f6959bbb3f13e233512e54043b9fdecc74f85721f33&)**
 
