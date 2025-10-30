@@ -17,3 +17,6 @@ To open the project all you have to do is click "Open" as shown in the image bel
 
 
 Now that you have clicked onto that button, all you have to do is select the .yyp of the project (The one you have downloaded) all you will have to do is wait for the project to open.
+
+# Second step. (kind of)
+- Introduction to the Gamemaker UI
